@@ -18,5 +18,6 @@ with ZipFile(source,'w',ZIP_DEFLATED) as z:
         for path in sorted((root/folder).rglob('*')):
             if path.is_file() and '__pycache__' not in path.parts:z.write(path,Path('wicher-experience')/path.relative_to(root))
     for name in ['README.md','SOURCES.md']:
-        z.write(root/name,Path('wicher-experience')/name)
+        if (root/name).is_file():
+            z.write(root/name,Path('wicher-experience')/name)
 for p in [deploy,source]:print(f'{p} ({p.stat().st_size/1024:.0f} KiB)')
