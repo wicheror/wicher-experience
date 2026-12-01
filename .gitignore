@@ -1,0 +1,5 @@
+dist/
+packages/
+SOURCES.md
+__pycache__/
+.DS_Store

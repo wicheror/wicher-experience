@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wicheror.github.io/wicher-experience/sitemap.xml

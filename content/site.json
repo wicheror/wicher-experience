@@ -1,0 +1,439 @@
+{
+  "name": "Mikołaj Wicher",
+  "email": "wicher.m@gmail.com",
+  "updated": "2026-12-01",
+  "projects": [
+    {
+      "id": "college-of-wizardry",
+      "title": "College of Wizardry",
+      "period": "2014–2018",
+      "category": "larp",
+      "image": "college-of-wizardry.webp",
+      "image_alt": {
+        "pl": "Uczestnicy College of Wizardry przy stołach w zamkowej sali",
+        "en": "College of Wizardry participants gathered in a castle dining hall"
+      },
+      "kind": {
+        "pl": "Larp immersyjny · Zamek Czocha",
+        "en": "Immersive larp · Czocha Castle"
+      },
+      "role": {
+        "pl": "Zespół projektowy i produkcyjny, koordynacja NPC, efekty specjalne",
+        "en": "Design and production team, NPC coordination, special effects"
+      },
+      "collaboration": {
+        "pl": "Liveform, Rollespilsakademiet i międzynarodowy zespół projektu",
+        "en": "Liveform, Rollespilsakademiet and the international project team"
+      },
+      "summary": {
+        "pl": "Zamek staje się szkołą magii. Zespół i uczestnicy wspólnie sprawiają, że ten świat zaczyna żyć.",
+        "en": "A castle becomes a school of magic. The team and participants work together to bring its world to life."
+      },
+      "lead": {
+        "pl": "Jak zamienić niezwykłą przestrzeń w świat, który odpowiada na działania uczestników?",
+        "en": "How do you turn an extraordinary place into a world that responds to its participants?"
+      },
+      "context": {
+        "pl": "College of Wizardry to międzynarodowy larp rozgrywany na Zamku Czocha. Uczestnicy wcielają się w osoby studiujące w szkole magii i budują własne relacje oraz historie w ramach wspólnego świata.",
+        "en": "College of Wizardry is an international larp held at Czocha Castle. Participants become students at a magical college, building their own relationships and stories within a shared world."
+      },
+      "contribution": {
+        "pl": "Pracowałem przy projekcie od pierwszej edycji, w zespole projektowym i realizacyjnym. Zajmowałem się koordynacją NPC — osób odgrywających postaci wspierające świat gry — a także pracą produkcyjną i efektami specjalnymi.",
+        "en": "I worked on the project from its first run as part of the design and production team. My responsibilities included coordinating NPCs — performers playing supporting characters — as well as production work and special effects."
+      },
+      "design": {
+        "pl": "Istotną częścią mojej pracy było prowadzenie zespołu oraz współtworzenie wątków w odpowiedzi na to, co robili uczestnicy. Przygotowana wcześniej struktura musiała zostawiać miejsce na improwizację i rozwój nieprzewidzianych historii.",
+        "en": "A central part of my work was leading the team and developing playable plots in response to participants’ actions. The prepared structure needed to leave room for improvisation and unexpected stories."
+      },
+      "takeaway": {
+        "pl": "Immersja powstaje we współpracy: przestrzeń, działania zespołu i inicjatywa graczy muszą wspierać to samo doświadczenie.",
+        "en": "Immersion is collaborative: the space, the team’s actions and the players’ initiative need to support the same experience."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Biogram w zespole The Forbidden History",
+            "en": "Biography on The Forbidden History team page"
+          },
+          "url": "https://theforbiddenhistory.info/the-team/"
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "title": "D8",
+      "period": "2017 · 2018 · 2023",
+      "category": "larp",
+      "image": "d8.webp",
+      "image_alt": {
+        "pl": "Grupa uczestników postapokaliptycznego larpa D8 w plenerze",
+        "en": "A group of participants in the post-apocalyptic larp D8 outdoors"
+      },
+      "kind": {
+        "pl": "Larp epizodyczny · Postapokalipsa",
+        "en": "Episodic larp · Post-apocalypse"
+      },
+      "role": {
+        "pl": "Współautor projektu gry; przy pierwszej edycji także koordynacja NPC i scenografia",
+        "en": "Game co-designer; also NPC coordination and scenography for the first run"
+      },
+      "collaboration": {
+        "pl": "Projekt gry: Jakub Barański i Mikołaj Wicher. Produkcja edycji 2023: LarpVenture",
+        "en": "Game design: Jakub Barański and Mikołaj Wicher. 2023 production: LarpVenture"
+      },
+      "summary": {
+        "pl": "Równoległe sceny, rytm serialu i możliwość wybrania własnej drogi przez wspólną opowieść.",
+        "en": "Parallel scenes, the rhythm of a TV series and the freedom to choose your own path through a shared story."
+      },
+      "lead": {
+        "pl": "Wspólny świat. Wiele scen. Każda osoba układa z nich własną historię.",
+        "en": "One shared world. Many scenes. Each person builds their own story from them."
+      },
+      "context": {
+        "pl": "D8 opowiada o zwykłych ludziach próbujących odbudować życie po upadku cywilizacji. Świat i postaci powstają z udziałem graczy, a konstrukcja gry skupia uwagę na przełomowych momentach ich historii.",
+        "en": "D8 follows ordinary people trying to rebuild their lives after the collapse of civilisation. Players help create the world and their characters, while the game’s structure focuses attention on pivotal moments in their stories."
+      },
+      "contribution": {
+        "pl": "Wspólnie z Jakubem Barańskim zaprojektowałem grę i jej epizodyczną strukturę. Przy pierwszej edycji zajmowałem się również koordynacją NPC i scenografią. Projekt był rozgrywany w 2017, 2018 i 2023 roku przez kolejne zespoły realizacyjne.",
+        "en": "Together with Jakub Barański, I designed the game and its episodic structure. For the first run, I also worked on NPC coordination and scenography. The game was run in 2017, 2018 and 2023 by successive production teams."
+      },
+      "design": {
+        "pl": "Gra jest podzielona na epizody z równolegle rozgrywanymi scenami. Uczestnik wybiera, w których chce wziąć udział. Każda scena ma własny sens, a zestawienie kolejnych wyborów buduje indywidualny łuk opowieści. Przeskoki w czasie pozwalają pokazać istotne wydarzenia bez odgrywania codziennej rutyny.",
+        "en": "The game is divided into episodes containing parallel scenes. Participants choose which scenes to join. Each scene works on its own, while a sequence of choices creates a personal story arc. Time jumps let the game focus on significant events rather than everyday routines."
+      },
+      "takeaway": {
+        "pl": "Struktura może wspierać swobodę: daje uczestnikom czytelne możliwości i pomaga im świadomie komponować własne doświadczenie.",
+        "en": "Structure can support freedom: it offers clear possibilities and helps participants consciously shape their own experience."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Opis i pełne credits projektu D8",
+            "en": "D8 description and full project credits"
+          },
+          "url": "https://larpventure.com/d8-en"
+        }
+      ]
+    },
+    {
+      "id": "eu4-grandest-lan",
+      "title": "EU4 Grandest LAN",
+      "period": "TURBOLARP × Paradox Interactive",
+      "category": "culture",
+      "image": "grandest-lan-castle.webp",
+      "image_alt": {
+        "pl": "Zamek Czocha o zmierzchu — miejsce Grandest LAN",
+        "en": "Czocha Castle at dusk — a Grandest LAN venue"
+      },
+      "kind": {
+        "pl": "Wydarzenie growe · Na żywo i online",
+        "en": "Gaming event · In person and online"
+      },
+      "role": {
+        "pl": "Współtworzenie cyklu wydarzeń w zespole TURBOLARP",
+        "en": "Co-creation of the event series as part of TURBOLARP"
+      },
+      "collaboration": {
+        "pl": "TURBOLARP i Paradox Interactive",
+        "en": "TURBOLARP and Paradox Interactive"
+      },
+      "summary": {
+        "pl": "Europa Universalis IV wychodzi poza ekran. Gra, dyplomacja i spotkanie społeczności stają się jednym wydarzeniem.",
+        "en": "Europa Universalis IV goes beyond the screen. Gameplay, diplomacy and a community gathering become one event."
+      },
+      "lead": {
+        "pl": "Co się wydarzy, kiedy dyplomacja z gry komputerowej przeniesie się między ludzi?",
+        "en": "What happens when diplomacy in a video game becomes a conversation between people?"
+      },
+      "context": {
+        "pl": "Grandest LAN łączy wieloosobową rozgrywkę w Europa Universalis IV ze spotkaniem społeczności. Cykl obejmował wydarzenia na żywo w polskich zamkach oraz edycje wirtualne.",
+        "en": "Grandest LAN combines multiplayer Europa Universalis IV with a community gathering. The series has included in-person events in Polish castles as well as virtual editions."
+      },
+      "contribution": {
+        "pl": "W ramach TURBOLARP współtworzyłem serię wydarzeń realizowanych z Paradox Interactive. W tym projekcie doświadczenie z gier na żywo spotkało się z kulturą gry komputerowej i potrzebami jej międzynarodowej społeczności.",
+        "en": "As part of TURBOLARP, I helped create the event series in collaboration with Paradox Interactive. The project brought experience from live games together with video game culture and the needs of its international community."
+      },
+      "design": {
+        "pl": "Wspólna rozgrywka jest osią wydarzenia, ale doświadczenie obejmuje także relacje między drużynami, rozmowy i atmosferę spotkania. Edycje online przenosiły ideę wspólnego wydarzenia do przestrzeni cyfrowej.",
+        "en": "Shared gameplay is the event’s core, but the experience also includes relationships between teams, conversations and the atmosphere of being together. Online editions brought that gathering into a digital space."
+      },
+      "takeaway": {
+        "pl": "Doświadczenie gry obejmuje także to, co dzieje się pomiędzy uczestnikami poza samym interfejsem.",
+        "en": "The experience of a game also includes what happens between participants beyond the interface."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Grandest LAN na stronie Paradox Interactive",
+            "en": "Grandest LAN on the Paradox Interactive website"
+          },
+          "url": "https://www.paradoxinteractive.com/eu4grandestlan-practical-information"
+        },
+        {
+          "label": {
+            "pl": "Biogram i opis współpracy w T3G",
+            "en": "T3G biography and description of the collaboration"
+          },
+          "url": "https://t3g.pl/blog/poznaj-animatorow-i-animatorki/"
+        }
+      ],
+      "image_credit": {
+        "pl": "Grandest LAN 2023 · materiały Paradox Interactive / TURBOLARP",
+        "en": "Grandest LAN 2023 · Paradox Interactive / TURBOLARP materials"
+      },
+      "gallery": [
+        {
+          "image": "grandest-lan-team.webp",
+          "alt": {
+            "pl": "Zespół wydarzenia Grandest LAN podczas rozmowy w zamkowym wnętrzu",
+            "en": "The Grandest LAN event team in conversation inside the castle"
+          },
+          "caption": {
+            "pl": "Zespół wydarzenia · materiały Paradox Interactive / TURBOLARP",
+            "en": "The event team · Paradox Interactive / TURBOLARP materials"
+          }
+        },
+        {
+          "image": "grandest-lan-czocha.webp",
+          "alt": {
+            "pl": "Zamek Czocha i dziedziniec — przestrzeń wydarzenia Grandest LAN",
+            "en": "Czocha Castle and its courtyard — the Grandest LAN setting"
+          },
+          "caption": {
+            "pl": "Miejsce wydarzenia · Grandest LAN 2023",
+            "en": "The venue · Grandest LAN 2023"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sztuczka",
+      "title": "Sztuczka",
+      "period": "2020",
+      "category": "culture",
+      "kind": {
+        "pl": "Interaktywna gra teatralna · Online",
+        "en": "Interactive theatre game · Online"
+      },
+      "role": {
+        "pl": "Współtwórca projektu",
+        "en": "Project co-creator"
+      },
+      "collaboration": {
+        "pl": "Teatr Śląski, Szymon Boruta i zespół projektu",
+        "en": "Teatr Śląski, Szymon Boruta and the project team"
+      },
+      "summary": {
+        "pl": "Spotkanie teatru i gry. Opowieść, którą odkrywa się przez własne działania.",
+        "en": "Theatre meets play. A story discovered through the participant’s own actions."
+      },
+      "lead": {
+        "pl": "Teatr jako przestrzeń odkrywania — także po drugiej stronie ekranu.",
+        "en": "Theatre as a space for discovery — including on the other side of a screen."
+      },
+      "context": {
+        "pl": "Sztuczka — Interaktywna Gra Teatralna to projekt online współtworzony z Teatrem Śląskim w Katowicach w ramach programu Kultura w sieci. Łączy teatralną opowieść z aktywnym odkrywaniem historii przez odbiorcę.",
+        "en": "Sztuczka — Interactive Theatre Game is an online project co-created with Teatr Śląski in Katowice through the Kultura w sieci programme. It combines theatrical storytelling with the participant’s active discovery of a story."
+      },
+      "contribution": {
+        "pl": "Współtworzyłem projekt z Szymonem Borutą i zespołem Teatru Śląskiego. To przykład mojej pracy na styku gier, kultury i doświadczeń cyfrowych.",
+        "en": "I co-created the project with Szymon Boruta and the Teatr Śląski team. It is an example of my work at the intersection of games, culture and digital experiences."
+      },
+      "design": {
+        "pl": "Punktem spotkania teatru i gry jest aktywność uczestnika. Odkrywanie informacji i budowanie z nich własnego rozumienia historii stają się częścią sposobu jej opowiedzenia.",
+        "en": "The meeting point of theatre and games is the participant’s activity. Discovering information and piecing together an understanding of the story become part of how that story is told."
+      },
+      "takeaway": {
+        "pl": "Interaktywna forma daje odbiorcy własną drogę przez opowieść i zmienia sposób spotkania z instytucją kultury.",
+        "en": "An interactive form gives the audience a personal route through a story and changes how they encounter a cultural institution."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Sztuczka — oficjalna strona Teatru Śląskiego",
+            "en": "Sztuczka — official Teatr Śląski project page"
+          },
+          "url": "https://teatrslaski.art.pl/repertuar/sztuczka-gra-teatralna/"
+        },
+        {
+          "label": {
+            "pl": "Biogram z opisem projektu",
+            "en": "Biography describing the project"
+          },
+          "url": "https://t3g.pl/blog/poznaj-animatorow-i-animatorki/"
+        }
+      ],
+      "image": "sztuczka-plakat.webp",
+      "image_alt": {
+        "pl": "Oryginalny plakat Sztuczka — Interaktywna gra teatralna, z dwiema sylwetkami na białym tle i czerwonym pasem",
+        "en": "Original Sztuczka — Interactive Theatre Game poster with two silhouettes on white and a red stripe"
+      },
+      "image_credit": {
+        "pl": "Oryginalny plakat projektu · TURBOLARP / Teatr Śląski",
+        "en": "Original project poster · TURBOLARP / Teatr Śląski"
+      },
+      "card_image": "sztuczka-plakat-card.webp",
+      "gallery": [
+        {
+          "image": "sztuczka-promo.webp",
+          "alt": {
+            "pl": "Trzy postaci w barwnych kostiumach — fotografia promocyjna Sztuczki",
+            "en": "Three characters in colourful costumes — a Sztuczka promotional photograph"
+          },
+          "caption": {
+            "pl": "Fotografia promocyjna · Teatr Śląski",
+            "en": "Promotional photograph · Teatr Śląski"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wszystko-dla-n",
+      "title": "Wszystko dla N.",
+      "english_title": "Anything for N.",
+      "period": "2014",
+      "category": "larp",
+      "image": "wszystko-dla-n.webp",
+      "image_alt": {
+        "pl": "Kameralna scena z larpa Wszystko dla N. w zaciemnionym wnętrzu",
+        "en": "An intimate scene from Anything for N. in a dimly lit room"
+      },
+      "kind": {
+        "pl": "Larp kameralny · Wiara i zaufanie",
+        "en": "Chamber larp · Faith and trust"
+      },
+      "role": {
+        "pl": "Współautor gry",
+        "en": "Game co-designer"
+      },
+      "collaboration": {
+        "pl": "Aleksander Tukaj i Mikołaj Wicher",
+        "en": "Aleksander Tukaj and Mikołaj Wicher"
+      },
+      "summary": {
+        "pl": "Gra o wierze i zaufaniu, w której czas, przestrzeń i zdarzenia przejmują rolę prowadzącego.",
+        "en": "A game about faith and trust, where time, space and events take on the role of a game master."
+      },
+      "lead": {
+        "pl": "Jak zaprojektować intensywną historię, która działa bez prowadzącego?",
+        "en": "How do you design an intense story that runs without a game master?"
+      },
+      "context": {
+        "pl": "Kameralny larp o wierze, zaufaniu i wspólnocie. Gra powstała dla sześciu uczestników i została zaprojektowana do rozgrywania bez moderacji w trakcie gry.",
+        "en": "A chamber larp about faith, trust and community. Created for six participants, the game was designed to run without moderation during play."
+      },
+      "contribution": {
+        "pl": "Wspólnie z Aleksandrem Tukajem stworzyłem scenariusz i konstrukcję gry. Za Wszystko dla N. otrzymaliśmy Złotą Maskę za najlepszą reżyserię na Pyrkonie w 2014 roku oraz Śląkfę w kategorii Twórca Roku za rok 2014, wręczoną w 2015 roku.",
+        "en": "Together with Aleksander Tukaj, I created the scenario and structure of the game. For Anything for N., we received the Golden Mask for Best Directing at Pyrkon in 2014, as well as the Śląkfa Creator of the Year award for 2014, presented in 2015."
+      },
+      "design": {
+        "pl": "Przebieg czasu, sekwencje zdarzeń i organizacja przestrzeni wspierają samodzielną rozgrywkę. Instrukcje i przygotowanie doświadczenia pozwalają kolejnym grupom wejść w historię bez obecności autorów jako prowadzących.",
+        "en": "The passage of time, sequences of events and spatial design support self-directed play. Instructions and preparation allow new groups to enter the story without the authors acting as game masters."
+      },
+      "takeaway": {
+        "pl": "Zaprojektowana struktura może prowadzić doświadczenie tak, by uczestnicy mieli przestrzeń na własne emocje i interpretacje.",
+        "en": "A designed structure can guide an experience while giving participants room for their own emotions and interpretations."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Komunikat o nagrodzie Śląkfa",
+            "en": "Śląkfa award announcement"
+          },
+          "url": "https://www.skf.org.pl/nagrody-im-janusza-zajdla-i-slakfy-rozdane/"
+        }
+      ]
+    },
+    {
+      "id": "antares",
+      "title": "Antares",
+      "period": "2021 · 2023",
+      "category": "larp",
+      "kind": {
+        "pl": "Larp społeczny · Science fiction",
+        "en": "Social larp · Science fiction"
+      },
+      "role": {
+        "pl": "Współautor gry",
+        "en": "Game co-designer"
+      },
+      "collaboration": {
+        "pl": "Katarzyna Czpak, Joanna Płaszewska i Mikołaj Wicher",
+        "en": "Katarzyna Czpak, Joanna Płaszewska and Mikołaj Wicher"
+      },
+      "summary": {
+        "pl": "Nowa planeta i nowa społeczność. Współpraca oraz samoorganizacja stają się mechanikami gry.",
+        "en": "A new planet and a new community. Collaboration and self-organisation become the game’s mechanics."
+      },
+      "lead": {
+        "pl": "Dać ludziom narzędzia i przestrzeń, żeby mogli wspólnie zbudować nowy świat.",
+        "en": "Give people the tools and space to build a new world together."
+      },
+      "context": {
+        "pl": "Antares to anarchistyczny, feel-good larp science fiction o budowaniu społeczności, inspirowany Wydziedziczonymi Ursuli K. Le Guin. Wykorzystuje epizodyczną strukturę rozwijaną wcześniej w D8.",
+        "en": "Antares is an anarchist, feel-good science fiction larp about building a community, inspired by Ursula K. Le Guin’s The Dispossessed. It uses the episodic structure previously developed in D8."
+      },
+      "contribution": {
+        "pl": "Współtworzyłem grę z Katarzyną Czpak i Joanną Płaszewską. Konstrukcja doświadczenia łączy warsztaty przygotowawcze, współtworzenie postaci i świata oraz sceny rozgrywane na przestrzeni wielu lat fikcyjnej historii.",
+        "en": "I co-created the game with Katarzyna Czpak and Joanna Płaszewska. The experience combines preparatory workshops, collaborative character and world creation, and scenes spanning many years of fictional history."
+      },
+      "design": {
+        "pl": "Część decyzji i zadań zwykle należących do organizatorów zostaje przekazana uczestnikom. Warsztaty przygotowują ich do komunikacji, rozwiązywania konfliktów i wspólnego podejmowania decyzji. Projekt zakłada doświadczenie wysiłku, który jednoczy.",
+        "en": "Some decisions and tasks usually handled by organisers are handed to participants. Workshops prepare them for communication, conflict resolution and collective decision-making. The design aims for an experience of effort that brings people together."
+      },
+      "takeaway": {
+        "pl": "Współpraca może być jednocześnie tematem opowieści i sposobem, w jaki doświadcza się gry.",
+        "en": "Collaboration can be both the story’s subject and the way the game is experienced."
+      },
+      "sources": [
+        {
+          "label": {
+            "pl": "Antares — BlackBox 3City",
+            "en": "Antares — BlackBox 3City"
+          },
+          "url": "https://bb3c.pl/larp/antares/"
+        },
+        {
+          "label": {
+            "pl": "Dokument projektowy Antares",
+            "en": "Antares design document"
+          },
+          "url": "https://app.notion.com/p/5c1253d1e363463d9910fc6f89d2a2a0"
+        }
+      ],
+      "image": "antares-creators.webp",
+      "image_alt": {
+        "pl": "Twórcy Antares na fotografii promocyjnej BlackBox 3City",
+        "en": "The creators of Antares in a BlackBox 3City promotional photograph"
+      },
+      "image_credit": {
+        "pl": "Twórcy Antares · fotografia promocyjna BlackBox 3City",
+        "en": "The creators of Antares · BlackBox 3City promotional photograph"
+      },
+      "gallery": [
+        {
+          "image": "antares-promo.webp",
+          "alt": {
+            "pl": "Retro futurystyczna grafika Antares z rakietą — materiał promocyjny BlackBox 3City",
+            "en": "Retro-futurist Antares rocket illustration — BlackBox 3City promotional material"
+          },
+          "caption": {
+            "pl": "Oryginalna grafika promocyjna Antares · BlackBox 3City",
+            "en": "Original Antares promotional artwork · BlackBox 3City"
+          }
+        },
+        {
+          "image": "antares-crew.webp",
+          "alt": {
+            "pl": "Kolaż portretów zespołu Antares Summer Week Crew",
+            "en": "Portrait collage of the Antares Summer Week Crew"
+          },
+          "caption": {
+            "pl": "Antares Summer Week Crew · BlackBox 3City",
+            "en": "Antares Summer Week Crew · BlackBox 3City"
+          }
+        }
+      ]
+    }
+  ]
+}
