@@ -2,7 +2,7 @@
 
 Gotowa strona statyczna. Wymaga jedynie hostingu plików. Nie potrzebuje WordPressa, bazy danych, Node.js ani usług zewnętrznych. Wszystkie zdjęcia, fonty, style i skrypty są lokalne.
 
-Wygląd: redakcyjny układ projektów, filmowe otwarcie autentyczną fotografią, lokalne kroje Newsreader i Inter oraz galerie College of Wizardry, D8 i EU4 Grandest LAN. Portret autora znajduje się w biogramie. Podstrony rozróżniają pytanie projektowe, rozwiązania i osobisty zakres pracy. Zmiany stylów i skryptów otrzymują w adresach identyfikator zawartości, aby po publikacji przeglądarka pobrała ich aktualną wersję.
+Wygląd: pełnoekranowe otwarcie z autentyczną fotografią College of Wizardry, duża typografia Newsreader i Inter oraz regularna siatka realizacji. Wszystkie sześć projektów ma jednakową szerokość i pole zdjęcia w proporcjach 3:2; na telefonie są wyświetlane w jednej kolumnie. Plakat i znaki wodne pozostają widoczne w pełnym kadrze. Opis działalności znajduje się pod otwarciem, a portret w biogramie. Nagłówek przechodzi z jasnej nawigacji na fotografii do czytelnego paska podczas przewijania. Źródła i galerie pozostają lokalne. Adresy stylów i skryptów zawierają identyfikator zawartości do odświeżania pamięci podręcznej po publikacji.
 
 ## GitHub Pages
 

@@ -190,14 +190,14 @@
         "pl": "D8 · fot. Kaja Skorzyńska / Larpografia · LarpVenture",
         "en": "D8 · photo: Kaja Skorzyńska / Larpografia · LarpVenture"
       },
-      "card_image": "d8-story-card.webp",
+      "card_image": "d8-scene.webp",
       "card_image_size": [
-        800,
-        1200
+        1600,
+        1066
       ],
       "card_image_alt": {
-        "pl": "Uczestniczka D8 z notatnikiem podczas sceny pod zadaszeniem",
-        "en": "A D8 participant with a notebook during a scene under a shelter"
+        "pl": "Scena z D8 — rozmowa postaci w lesie",
+        "en": "A scene from D8 — characters in conversation in the forest"
       },
       "gallery": [
         {

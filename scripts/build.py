@@ -21,7 +21,7 @@ COPY = {'pl': {'title': 'Mikołaj Wicher — projektowanie doświadczeń i larp�
         'skip': 'Przejdź do treści',
         'menu': 'Menu',
         'eyebrow': 'Experience designer · Larp designer · Producent',
-        'hero': 'Co się wydarzy,<br><em>jeśli…?</em>',
+        'hero': '<span>Co się</span> <span>wydarzy,</span> <em>jeśli…?</em>',
         'intro': 'Projektuję gry, sytuacje i doświadczenia, w których uczestnicy mają realny wpływ na to, co się '
                  'wydarzy. Tworzę zarówno kameralne gry, jak i złożone międzynarodowe produkcje.',
         'work_cta': 'Zobacz projekty',
@@ -179,7 +179,7 @@ COPY = {'pl': {'title': 'Mikołaj Wicher — projektowanie doświadczeń i larp�
         'skip': 'Skip to content',
         'menu': 'Menu',
         'eyebrow': 'Experience designer · Larp designer · Producer',
-        'hero': 'What happens<br><em>if…?</em>',
+        'hero': '<span>What</span> <span>happens</span> <em>if…?</em>',
         'intro': 'I design games, situations and experiences in which participants have a genuine influence on '
                  'what unfolds. My work ranges from intimate games to large-scale international productions.',
         'work_cta': 'Explore my work',
@@ -347,7 +347,7 @@ def asset(current, name):
 def external(url, label, cls='text-link'):
     return f'<a class="{cls}" href="{E(url)}" rel="noreferrer">{E(label)}</a>'
 
-def head(current, lang, title, description, alternate, site_url):
+def head(current, lang, title, description, alternate, site_url, page_type="page"):
     absolute = (site_url.rstrip('/') + '/' + current.as_posix()) if site_url else None
     social = '<meta property="og:type" content="website"><meta property="og:locale" content="'+('pl_PL' if lang == 'pl' else 'en_GB')+'">'
     if site_url:
@@ -361,13 +361,13 @@ def head(current, lang, title, description, alternate, site_url):
 <link rel="stylesheet" href="{asset(current,'fonts/fonts.css')}">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}">{social}
 <link rel="stylesheet" href="{asset(current,'site.css')}?v={ASSET_REV}">
-<script src="{asset(current,'site.js')}?v={ASSET_REV}" defer></script></head><body>'''
+<script src="{asset(current,'site.js')}?v={ASSET_REV}" defer></script></head><body class="{page_type}">'''
 
 def header(current,lang,alternate,is_home=False):
     c=COPY[lang]
     nav=''.join(f'<a href="{link(current,home_path(lang)) if not is_home else ""}#{section}">{E(label)}</a>' for section,label in zip(['work','about','contact'],c['nav']))
     languages=''.join(f'<a href="{link(current,alternate[l])}" lang="{l}" hreflang="{l}"'+(' aria-current="page"' if l==lang else '')+f'>{l.upper()}</a>' for l in ['pl','en'])
-    return f'''<a class="skip-link" href="#main">{c['skip']}</a><header class="header"><div class="container header-inner">
+    return f'''<a class="skip-link" href="#main">{c['skip']}</a><header class="header{' header-home' if is_home else ''}"><div class="container header-inner">
 <a href="{link(current,home_path(lang))}" class="site-name" aria-label="Mikołaj Wicher — {'strona główna' if lang=='pl' else 'home'}">Mikołaj Wicher</a>
 <nav class="desktop-nav" aria-label="{'Nawigacja główna' if lang=='pl' else 'Main navigation'}">{nav}</nav>
 <div class="header-controls"><nav class="languages" aria-label="{'Język' if lang=='pl' else 'Language'}">{languages}</nav>
@@ -381,7 +381,10 @@ def footer(current,lang):
 def media(current,p,lang,hero=False):
     filename=p['image'] if hero else p.get('card_image',p['image'])
     size=p['image_size'] if hero else p.get('card_image_size',p['image_size'])
-    return f'<img src="{asset(current,"images/"+filename)}" alt="{E((p.get("card_image_alt",p["image_alt"]) if not hero else p["image_alt"])[lang])}" width="{size[0]}" height="{size[1]}" loading="{"eager" if hero else "lazy"}" decoding="async"'+(' fetchpriority="high"' if hero else '')+'>'
+    responsive=''
+    if not hero and p.get('card_image') and filename!=p['image']:
+        responsive=f' srcset="{asset(current,"images/"+filename)} {size[0]}w, {asset(current,"images/"+p["image"])} {p["image_size"][0]}w" sizes="(max-width: 680px) 100vw, (max-width: 1560px) 50vw, 700px"'
+    return f'<img src="{asset(current,"images/"+filename)}" alt="{E((p.get("card_image_alt",p["image_alt"]) if not hero else p["image_alt"])[lang])}" width="{size[0]}" height="{size[1]}" loading="{"eager" if hero else "lazy"}" decoding="async"'+responsive+(' fetchpriority="high"' if hero else '')+'>'
 
 def contact(current,lang,compact=False):
     c=COPY[lang]
@@ -400,7 +403,7 @@ def home(lang,site_url):
     cards=[]
     for p in DATA['projects']:
         title=p.get('english_title',p['title']) if lang=='en' else p['title']
-        cards.append(f'''<article class="project-card" data-category="{p['category']}" data-project="{p['id']}"><a class="project-link" href="{link(current,project_path(lang,p))}"><div class="project-image {p['id']}">{media(current,p,lang)}</div><div class="project-meta"><span>{E(p['kind'][lang])}</span><span>{E(p['period'])}</span></div><h3>{E(title)}</h3><p class="project-summary">{E(p['summary'][lang])}</p><p class="project-role"><span>{c['role_label']}</span>{E(p['role'][lang])}</p><span class="project-open">{c['read']}</span></a></article>''')
+        cards.append(f'''<article class="project-card" data-category="{p['category']}" data-project="{p['id']}"><a class="project-link" href="{link(current,project_path(lang,p))}" aria-label="{E(title)} — {c['read']}"><div class="project-image {p['id']}">{media(current,p,lang)}</div><div class="project-information"><div class="project-meta"><span>{E(p['kind'][lang])}</span><span>{E(p['period'])}</span></div><div class="project-title"><h3>{E(title)}</h3><span class="project-open">{c['read']}</span></div><p class="project-summary">{E(p['lead'][lang])}</p><p class="project-role"><span>{c['role_label']}</span>{E(p['role'][lang])}</p></div></a></article>''')
     filters=''.join(f'<button type="button" class="filter" data-filter="{k}" aria-pressed="{str(i==0).lower()}">{label}</button>' for i,(k,label) in enumerate(c['filters']))
     services=''.join(f'<div class="service"><h3>{title}</h3><p>{body}</p></div>' for title,body in c['services'])
     pubs=''.join(f'<article class="publication"><p class="eyebrow">{meta}</p><h3>{title}</h3><p>{desc}</p>{external(url,label)}</article>' for title,meta,desc,label,url in c['publications'])
@@ -409,9 +412,16 @@ def home(lang,site_url):
     about=''.join(f'<p>{text}</p>' for text in c['about'])
     other_work=''.join(f'<li><h3>{title}</h3><p>{desc}</p></li>' for title,desc in c['other_work'])
     n=next(p for p in DATA['projects'] if p['id']=='college-of-wizardry')
-    return head(current,lang,c['title'],c['description'],alternate,site_url)+header(current,lang,alternate,True)+f'''
+    cover=next(item for item in n['gallery'] if item['image']=='college-fire.webp')
+    cover=dict(cover,image='college-fire-cover.webp',size=[2400, 1603])
+    hero_title=c['hero']
+    intro_main,separator,intro_secondary=c['intro'].partition('. ')
+    if separator:intro_main+='.'
+    intro_label='Projektowanie doświadczeń' if lang=='pl' else 'Experience design'
+    return head(current,lang,c['title'],c['description'],alternate,site_url,'home')+header(current,lang,alternate,True)+f'''
 <main id="main">
-<section class="hero"><div class="container"><div class="hero-head"><div><p class="eyebrow">{c['eyebrow']}</p><h1>{c['hero']}</h1></div><div class="hero-copy"><p class="hero-intro">{c['intro']}</p><div class="hero-actions"><a class="button button-light" href="#work">{c['work_cta']}</a><a class="text-link" href="#contact">{c['contact_cta']}</a></div><p class="hero-location">{c['location']}</p></div></div><figure class="hero-scene"><img src="{asset(current,'images/'+n['image'])}" alt="{E(n['image_alt'][lang])}" width="{n['image_size'][0]}" height="{n['image_size'][1]}" fetchpriority="high"><figcaption><a href="{link(current,project_path(lang,n))}">{c['hero_caption']}</a><span>{c['hero_credit']}</span></figcaption></figure></div></section>
+<section class="hero"><figure class="hero-scene"><img src="{asset(current,'images/'+cover['image'])}" alt="{E(cover['alt'][lang])}" width="{cover['size'][0]}" height="{cover['size'][1]}" fetchpriority="high"></figure><div class="container hero-content"><p class="eyebrow">{c['eyebrow']}</p><h1>{hero_title}</h1><a class="hero-cta" href="#work">{c['work_cta']}</a></div><div class="hero-bottom container"><a href="{link(current,project_path(lang,n))}">College of Wizardry <span>{"Zamek Czocha" if lang=="pl" else "Czocha Castle"}</span></a><p>{c['hero_credit']}</p></div></section>
+<section class="introduction"><div class="container introduction-grid"><div class="intro-meta"><p class="eyebrow">{intro_label}</p><p>{c['location']}</p></div><div class="intro-copy"><p class="intro-main">{E(intro_main)}</p><div class="intro-secondary"><p>{E(intro_secondary)}</p><a class="text-link" href="#contact">{c['contact_cta']}</a></div></div></div></section>
 <section class="section work" id="work"><div class="container"><div class="section-head"><div><p class="eyebrow">{c['selected']}</p><h2>{c['work_heading']}</h2></div><p>{c['work_intro']}</p></div><div class="work-tools"><div class="filters" aria-label="{'Filtruj projekty' if lang=='pl' else 'Filter projects'}" hidden>{filters}</div><details class="larp-explainer"><summary>{c['larp_question']}</summary><p>{c['larp_answer']}</p></details></div><p class="visually-hidden filter-status" role="status" data-prefix="{c['filter_result']}"></p><div class="project-grid" data-filter="all">{''.join(cards)}</div><div class="other-work"><h2>{c['other_label']}</h2><ul>{other_work}</ul></div></div></section>
 <section class="section about" id="about"><div class="container about-grid"><div class="about-heading"><p class="eyebrow">{c['about_label']}</p><h2>{c['about_heading']}</h2><figure class="about-portrait"><img src="{asset(current,'images/mikolaj-wicher-profil.webp')}" alt="{c['portrait']}" loading="lazy" width="1200" height="800"></figure></div><div class="about-copy">{about}{external('https://nicolaswicher.com/',c['art_link'])}</div></div></section>
 <section class="services section"><div class="container services-grid"><div><p class="eyebrow">{c['services_label']}</p><h2>{c['services_heading']}</h2></div><div class="service-list">{services}</div></div></section>
