@@ -35,6 +35,7 @@ if (filterContainer && filters.length) {
   filterContainer.hidden = false;
   filters.forEach(button => button.addEventListener('click', () => {
     const category = button.dataset.filter;
+    document.querySelector('.project-grid').dataset.filter = category;
     filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
     projects.forEach(project => {
       project.hidden = category !== 'all' && project.dataset.category !== category;

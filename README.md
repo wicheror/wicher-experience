@@ -1,6 +1,8 @@
 # Mikołaj Wicher — portfolio PL / EN
 
-Gotowa strona statyczna. Wymaga jedynie hostingu plików. Nie potrzebuje WordPressa, bazy danych, Node.js ani usług zewnętrznych. Wszystkie zdjęcia, style i skrypty są lokalne.
+Gotowa strona statyczna. Wymaga jedynie hostingu plików. Nie potrzebuje WordPressa, bazy danych, Node.js ani usług zewnętrznych. Wszystkie zdjęcia, fonty, style i skrypty są lokalne.
+
+Wygląd: redakcyjny układ projektów, filmowe otwarcie autentyczną fotografią, lokalne kroje Newsreader i Inter oraz galerie College of Wizardry, D8 i EU4 Grandest LAN. Portret autora znajduje się w biogramie. Podstrony rozróżniają pytanie projektowe, rozwiązania i osobisty zakres pracy. Zmiany stylów i skryptów otrzymują w adresach identyfikator zawartości, aby po publikacji przeglądarka pobrała ich aktualną wersję.
 
 ## GitHub Pages
 
@@ -51,6 +53,7 @@ Na własnym serwerze Caddy lub Nginx wystarczy udostępnianie plików statycznyc
 - `src/site.css`: wygląd i układy mobilne.
 - `src/site.js`: filtry projektów, menu i kopiowanie e-maila.
 - `src/assets/images`: zdjęcia w WebP.
+- `src/assets/fonts`: lokalne fonty WOFF2 i ich licencje SIL Open Font License.
 - `SOURCES.md`: lokalne notatki o źródłach, pomijane w repozytorium i publikowanej stronie.
 
 Po zmianach uruchom `python3 scripts/build.py`, `python3 scripts/check.py` i `python3 scripts/package.py`. Wgrywamy wyłącznie zawartość `dist`, a nie dokumenty robocze i skrypty.
@@ -61,4 +64,4 @@ Dwie wersje strony głównej, po sześć przetłumaczonych opisów projektów or
 
 Zastosowano semantyczny HTML, teksty alternatywne, widoczny fokus, pomijanie nawigacji, respektowanie ograniczenia animacji. Brak formularzy, cookies i analityki. E-mail otwiera program pocztowy; kopiowanie adresu jest dodatkową opcją w obsługiwanych przeglądarkach.
 
-Fotografie z poprzedniego portfolio pozostawiono w ich rzeczywistej rozdzielczości. Mocniejsze pliki źródłowe można podmienić później, bez przebudowy strony.
+Zdjęcia są podpisane na podstronach i w informacjach o materiałach. Fotografie D8: Kaja Skorzyńska / Larpografia, LarpVenture; zachowano oryginalne znaki wodne. Materiały fotograficzne nie są objęte licencją fontów.

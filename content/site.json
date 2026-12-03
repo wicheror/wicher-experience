@@ -1,17 +1,17 @@
 {
   "name": "Mikołaj Wicher",
   "email": "wicher.m@gmail.com",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "projects": [
     {
       "id": "college-of-wizardry",
       "title": "College of Wizardry",
       "period": "2014–2018",
       "category": "larp",
-      "image": "college-of-wizardry.webp",
+      "image": "college-alchemy.webp",
       "image_alt": {
-        "pl": "Uczestnicy College of Wizardry przy stołach w zamkowej sali",
-        "en": "College of Wizardry participants gathered in a castle dining hall"
+        "pl": "Uczestniczki College of Wizardry podczas zajęć z alchemii przy świecach",
+        "en": "College of Wizardry participants in a candlelit alchemy class"
       },
       "kind": {
         "pl": "Larp immersyjny · Zamek Czocha",
@@ -26,8 +26,8 @@
         "en": "Liveform, Rollespilsakademiet and the international project team"
       },
       "summary": {
-        "pl": "Zamek staje się szkołą magii. Zespół i uczestnicy wspólnie sprawiają, że ten świat zaczyna żyć.",
-        "en": "A castle becomes a school of magic. The team and participants work together to bring its world to life."
+        "pl": "Jak sprawić, żeby fikcyjna szkoła magii stała się na kilka dni rzeczywistym środowiskiem życia? Międzynarodowa produkcja larpowa na Zamku Czocha.",
+        "en": "How can a fictional school of magic become a place people genuinely inhabit for several days? An international larp production at Czocha Castle."
       },
       "lead": {
         "pl": "Jak zamienić niezwykłą przestrzeń w świat, który odpowiada na działania uczestników?",
@@ -57,6 +57,70 @@
           },
           "url": "https://theforbiddenhistory.info/the-team/"
         }
+      ],
+      "question": {
+        "pl": "Jak przygotować fikcyjną instytucję do życia, zostawiając miejsce na improwizację i inicjatywę uczestników?",
+        "en": "How can a fictional institution be brought to life while leaving room for improvisation and participant initiative?"
+      },
+      "image_size": [
+        1600,
+        1067
+      ],
+      "image_credit": {
+        "pl": "College of Wizardry · fotografia z archiwum projektu",
+        "en": "College of Wizardry · photograph from the project archive"
+      },
+      "card_image": "college-alchemy-card.webp",
+      "card_image_size": [
+        900,
+        600
+      ],
+      "gallery": [
+        {
+          "image": "college-dining.webp",
+          "alt": {
+            "pl": "Uczestnicy w zamkowej sali przed posiłkiem",
+            "en": "Participants in the castle dining hall before a meal"
+          },
+          "caption": {
+            "pl": "Uczestnicy w zamkowej sali przed posiłkiem · fot. / photo: Nadina Wiorkiewicz",
+            "en": "Participants in the castle dining hall before a meal · fot. / photo: Nadina Wiorkiewicz"
+          },
+          "size": [
+            1400,
+            933
+          ]
+        },
+        {
+          "image": "college-anthem.webp",
+          "alt": {
+            "pl": "Wspólne śpiewanie hymnu szkoły",
+            "en": "Singing the school anthem together"
+          },
+          "caption": {
+            "pl": "Wspólne śpiewanie hymnu szkoły · College of Wizardry",
+            "en": "Singing the school anthem together · College of Wizardry"
+          },
+          "size": [
+            1400,
+            933
+          ]
+        },
+        {
+          "image": "college-fire.webp",
+          "alt": {
+            "pl": "Wieczorna scena z pokazem ognia na dziedzińcu",
+            "en": "An evening scene with a fire performance in the courtyard"
+          },
+          "caption": {
+            "pl": "Wieczorna scena z pokazem ognia na dziedzińcu · College of Wizardry",
+            "en": "An evening scene with a fire performance in the courtyard · College of Wizardry"
+          },
+          "size": [
+            1600,
+            1068
+          ]
+        }
       ]
     },
     {
@@ -64,10 +128,10 @@
       "title": "D8",
       "period": "2017 · 2018 · 2023",
       "category": "larp",
-      "image": "d8.webp",
+      "image": "d8-scene.webp",
       "image_alt": {
-        "pl": "Grupa uczestników postapokaliptycznego larpa D8 w plenerze",
-        "en": "A group of participants in the post-apocalyptic larp D8 outdoors"
+        "pl": "Scena z D8 — rozmowa postaci w lesie",
+        "en": "A scene from D8 — characters in conversation in the forest"
       },
       "kind": {
         "pl": "Larp epizodyczny · Postapokalipsa",
@@ -82,8 +146,8 @@
         "en": "Game design: Jakub Barański and Mikołaj Wicher. 2023 production: LarpVenture"
       },
       "summary": {
-        "pl": "Równoległe sceny, rytm serialu i możliwość wybrania własnej drogi przez wspólną opowieść.",
-        "en": "Parallel scenes, the rhythm of a TV series and the freedom to choose your own path through a shared story."
+        "pl": "Larp inspirowany strukturą serialu. Równoległe sceny, epizodyczna narracja i możliwość wyboru własnej drogi przez historię.",
+        "en": "A larp inspired by the structure of a television series. Parallel scenes, episodic storytelling and the freedom to choose your own path through the story."
       },
       "lead": {
         "pl": "Wspólny świat. Wiele scen. Każda osoba układa z nich własną historię.",
@@ -113,6 +177,89 @@
           },
           "url": "https://larpventure.com/d8-en"
         }
+      ],
+      "question": {
+        "pl": "Jak połączyć strukturę serialu ze swobodą uczestnika, który sam wybiera swoją drogę przez opowieść?",
+        "en": "How can the structure of a television series support participants who choose their own path through the story?"
+      },
+      "image_size": [
+        1600,
+        1066
+      ],
+      "image_credit": {
+        "pl": "D8 · fot. Kaja Skorzyńska / Larpografia · LarpVenture",
+        "en": "D8 · photo: Kaja Skorzyńska / Larpografia · LarpVenture"
+      },
+      "card_image": "d8-story-card.webp",
+      "card_image_size": [
+        800,
+        1200
+      ],
+      "card_image_alt": {
+        "pl": "Uczestniczka D8 z notatnikiem podczas sceny pod zadaszeniem",
+        "en": "A D8 participant with a notebook during a scene under a shelter"
+      },
+      "gallery": [
+        {
+          "image": "d8-story.webp",
+          "alt": {
+            "pl": "Scena pod zadaszeniem",
+            "en": "A scene under a shelter"
+          },
+          "caption": {
+            "pl": "Scena pod zadaszeniem · D8 · Kaja Skorzyńska / Larpografia · LarpVenture",
+            "en": "A scene under a shelter · D8 · Kaja Skorzyńska / Larpografia · LarpVenture"
+          },
+          "size": [
+            1000,
+            1500
+          ]
+        },
+        {
+          "image": "d8-props.webp",
+          "alt": {
+            "pl": "Rekwizyty i działanie podczas gry",
+            "en": "Props and actions during play"
+          },
+          "caption": {
+            "pl": "Rekwizyty i działanie podczas gry · D8 · Kaja Skorzyńska / Larpografia · LarpVenture",
+            "en": "Props and actions during play · D8 · Kaja Skorzyńska / Larpografia · LarpVenture"
+          },
+          "size": [
+            1000,
+            1500
+          ]
+        },
+        {
+          "image": "d8-action.webp",
+          "alt": {
+            "pl": "Interakcja postaci w plenerze",
+            "en": "Characters interacting outdoors"
+          },
+          "caption": {
+            "pl": "Interakcja postaci w plenerze · D8 · Kaja Skorzyńska / Larpografia · LarpVenture",
+            "en": "Characters interacting outdoors · D8 · Kaja Skorzyńska / Larpografia · LarpVenture"
+          },
+          "size": [
+            1000,
+            1500
+          ]
+        },
+        {
+          "image": "d8-forest.webp",
+          "alt": {
+            "pl": "Scena rozgrywana w lesie",
+            "en": "A scene played in the forest"
+          },
+          "caption": {
+            "pl": "Scena rozgrywana w lesie · D8 · Kaja Skorzyńska / Larpografia · LarpVenture",
+            "en": "A scene played in the forest · D8 · Kaja Skorzyńska / Larpografia · LarpVenture"
+          },
+          "size": [
+            1000,
+            1500
+          ]
+        }
       ]
     },
     {
@@ -120,10 +267,10 @@
       "title": "EU4 Grandest LAN",
       "period": "TURBOLARP × Paradox Interactive",
       "category": "culture",
-      "image": "grandest-lan-castle.webp",
+      "image": "grandest-lan-gameplay.webp",
       "image_alt": {
-        "pl": "Zamek Czocha o zmierzchu — miejsce Grandest LAN",
-        "en": "Czocha Castle at dusk — a Grandest LAN venue"
+        "pl": "Gracze w kostiumach przy komputerach podczas EU4 Grandest LAN",
+        "en": "Players in costume at their computers during EU4 Grandest LAN"
       },
       "kind": {
         "pl": "Wydarzenie growe · Na żywo i online",
@@ -138,8 +285,8 @@
         "en": "TURBOLARP and Paradox Interactive"
       },
       "summary": {
-        "pl": "Europa Universalis IV wychodzi poza ekran. Gra, dyplomacja i spotkanie społeczności stają się jednym wydarzeniem.",
-        "en": "Europa Universalis IV goes beyond the screen. Gameplay, diplomacy and a community gathering become one event."
+        "pl": "Co się dzieje, kiedy strategia komputerowa wychodzi poza ekran? Rozgrywka, dyplomacja i relacje między graczami jako elementy jednego wydarzenia.",
+        "en": "What happens when a strategy game moves beyond the screen? Gameplay, diplomacy and relationships between players become part of a single event."
       },
       "lead": {
         "pl": "Co się wydarzy, kiedy dyplomacja z gry komputerowej przeniesie się między ludzi?",
@@ -178,32 +325,83 @@
         }
       ],
       "image_credit": {
-        "pl": "Grandest LAN 2023 · materiały Paradox Interactive / TURBOLARP",
-        "en": "Grandest LAN 2023 · Paradox Interactive / TURBOLARP materials"
+        "pl": "EU4 Grandest LAN · archiwum TURBOLARP / Paradox Interactive",
+        "en": "EU4 Grandest LAN · TURBOLARP / Paradox Interactive archive"
       },
       "gallery": [
         {
-          "image": "grandest-lan-team.webp",
+          "image": "grandest-lan-community.webp",
           "alt": {
-            "pl": "Zespół wydarzenia Grandest LAN podczas rozmowy w zamkowym wnętrzu",
-            "en": "The Grandest LAN event team in conversation inside the castle"
+            "pl": "Wspólne emocje uczestników podczas wydarzenia",
+            "en": "Participants sharing a moment during the event"
           },
           "caption": {
-            "pl": "Zespół wydarzenia · materiały Paradox Interactive / TURBOLARP",
-            "en": "The event team · Paradox Interactive / TURBOLARP materials"
-          }
+            "pl": "Wspólne emocje uczestników podczas wydarzenia · EU4 Grandest LAN · TURBOLARP / Paradox Interactive",
+            "en": "Participants sharing a moment during the event · EU4 Grandest LAN · TURBOLARP / Paradox Interactive"
+          },
+          "size": [
+            1400,
+            933
+          ]
         },
         {
-          "image": "grandest-lan-czocha.webp",
+          "image": "grandest-lan-diplomacy.webp",
           "alt": {
-            "pl": "Zamek Czocha i dziedziniec — przestrzeń wydarzenia Grandest LAN",
-            "en": "Czocha Castle and its courtyard — the Grandest LAN setting"
+            "pl": "Rozmowa uczestników poza ekranem",
+            "en": "A conversation between participants away from the screen"
           },
           "caption": {
-            "pl": "Miejsce wydarzenia · Grandest LAN 2023",
-            "en": "The venue · Grandest LAN 2023"
-          }
+            "pl": "Rozmowa uczestników poza ekranem · EU4 Grandest LAN 2023 · TURBOLARP / Paradox Interactive",
+            "en": "A conversation between participants away from the screen · EU4 Grandest LAN 2023 · TURBOLARP / Paradox Interactive"
+          },
+          "size": [
+            1400,
+            933
+          ]
+        },
+        {
+          "image": "grandest-lan-teamplay.webp",
+          "alt": {
+            "pl": "Gracze podczas wspólnej rozgrywki",
+            "en": "Players during a shared game"
+          },
+          "caption": {
+            "pl": "Gracze podczas wspólnej rozgrywki · EU4 Grandest LAN 2023 · TURBOLARP / Paradox Interactive",
+            "en": "Players during a shared game · EU4 Grandest LAN 2023 · TURBOLARP / Paradox Interactive"
+          },
+          "size": [
+            1400,
+            933
+          ]
+        },
+        {
+          "image": "grandest-lan-castle.webp",
+          "alt": {
+            "pl": "Zamek Czocha o zmierzchu",
+            "en": "Czocha Castle at dusk"
+          },
+          "caption": {
+            "pl": "Miejsce wydarzenia · Zamek Czocha",
+            "en": "The event venue · Czocha Castle"
+          },
+          "size": [
+            1800,
+            1200
+          ]
         }
+      ],
+      "question": {
+        "pl": "Jak rozgrywka komputerowa, dyplomacja i spotkanie społeczności mogą tworzyć jedno doświadczenie?",
+        "en": "How can digital gameplay, diplomacy and a community gathering become one experience?"
+      },
+      "image_size": [
+        1600,
+        1067
+      ],
+      "card_image": "grandest-lan-gameplay-card.webp",
+      "card_image_size": [
+        900,
+        600
       ]
     },
     {
@@ -224,8 +422,8 @@
         "en": "Teatr Śląski, Szymon Boruta and the project team"
       },
       "summary": {
-        "pl": "Spotkanie teatru i gry. Opowieść, którą odkrywa się przez własne działania.",
-        "en": "Theatre meets play. A story discovered through the participant’s own actions."
+        "pl": "Interaktywna gra teatralna, w której odbiorca odkrywa opowieść poprzez własne działania.",
+        "en": "An interactive theatrical game in which the audience discovers the story through their own actions."
       },
       "lead": {
         "pl": "Teatr jako przestrzeń odkrywania — także po drugiej stronie ekranu.",
@@ -283,8 +481,24 @@
           "caption": {
             "pl": "Fotografia promocyjna · Teatr Śląski",
             "en": "Promotional photograph · Teatr Śląski"
-          }
+          },
+          "size": [
+            768,
+            512
+          ]
         }
+      ],
+      "question": {
+        "pl": "Jak uczynić działanie odbiorcy częścią sposobu opowiadania teatralnej historii?",
+        "en": "How can the audience’s own actions become part of the way a theatrical story is told?"
+      },
+      "image_size": [
+        1400,
+        1980
+      ],
+      "card_image_size": [
+        600,
+        849
       ]
     },
     {
@@ -311,8 +525,8 @@
         "en": "Aleksander Tukaj and Mikołaj Wicher"
       },
       "summary": {
-        "pl": "Gra o wierze i zaufaniu, w której czas, przestrzeń i zdarzenia przejmują rolę prowadzącego.",
-        "en": "A game about faith and trust, where time, space and events take on the role of a game master."
+        "pl": "Kameralna gra o wierze i zaufaniu, w której czas, przestrzeń i zaprojektowane zdarzenia przejmują część funkcji prowadzącego.",
+        "en": "An intimate game about faith and trust, where time, space and designed events take over some of the functions of a game master."
       },
       "lead": {
         "pl": "Jak zaprojektować intensywną historię, która działa bez prowadzącego?",
@@ -342,7 +556,19 @@
           },
           "url": "https://www.skf.org.pl/nagrody-im-janusza-zajdla-i-slakfy-rozdane/"
         }
-      ]
+      ],
+      "question": {
+        "pl": "Jak zaprojektować grę, która prowadzi uczestników bez stałej obecności mistrza gry?",
+        "en": "How can a game guide participants without the continuous presence of a game master?"
+      },
+      "image_size": [
+        1588,
+        1126
+      ],
+      "image_credit": {
+        "pl": "Fotografia z archiwum portfolio",
+        "en": "Photograph from the portfolio archive"
+      }
     },
     {
       "id": "antares",
@@ -362,8 +588,8 @@
         "en": "Katarzyna Czpak, Joanna Płaszewska and Mikołaj Wicher"
       },
       "summary": {
-        "pl": "Nowa planeta i nowa społeczność. Współpraca oraz samoorganizacja stają się mechanikami gry.",
-        "en": "A new planet and a new community. Collaboration and self-organisation become the game’s mechanics."
+        "pl": "Gra o budowaniu społeczności na nowej planecie. Współpraca i samoorganizacja są zarówno tematem, jak i mechaniką doświadczenia.",
+        "en": "A game about building a community on a new planet. Collaboration and self-organisation are both the subject and the mechanics of the experience."
       },
       "lead": {
         "pl": "Dać ludziom narzędzia i przestrzeń, żeby mogli wspólnie zbudować nowy świat.",
@@ -420,7 +646,11 @@
           "caption": {
             "pl": "Oryginalna grafika promocyjna Antares · BlackBox 3City",
             "en": "Original Antares promotional artwork · BlackBox 3City"
-          }
+          },
+          "size": [
+            1500,
+            1125
+          ]
         },
         {
           "image": "antares-crew.webp",
@@ -431,8 +661,20 @@
           "caption": {
             "pl": "Antares Summer Week Crew · BlackBox 3City",
             "en": "Antares Summer Week Crew · BlackBox 3City"
-          }
+          },
+          "size": [
+            1500,
+            1125
+          ]
         }
+      ],
+      "question": {
+        "pl": "Jak zaprojektować grę o samoorganizacji, która sama opiera się na samoorganizacji?",
+        "en": "How can a game about self-organisation be built around self-organisation itself?"
+      },
+      "image_size": [
+        1500,
+        1125
       ]
     }
   ]
